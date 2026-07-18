@@ -141,6 +141,16 @@ img, video { display: block; max-width: 100%; }
 .benefit-calculator p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.58; }
 .benefit-calculator article:last-child p { color: rgba(255,255,255,.7); }
 
+.recognition-block { margin: 0 0 72px; }
+.recognition-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.recognition-grid article { min-height: 270px; display: flex; flex-direction: column; padding: 25px; border-radius: 25px; color: white; background: var(--navy); }
+.recognition-grid article:nth-child(2) { background: var(--violet); }
+.recognition-grid article:nth-child(3) { color: var(--ink); background: var(--lime); }
+.recognition-grid article:nth-child(4) { color: var(--ink); background: white; }
+.recognition-grid span { font: 800 12px 'Unbounded'; }
+.recognition-grid h4 { margin: auto 0 12px; font: 700 21px/1.12 'Unbounded'; letter-spacing: -.04em; }
+.recognition-grid p { margin: 0; opacity: .72; font-size: 13px; line-height: 1.55; }
+
 .value-selector { display: grid; grid-template-columns: .8fr 1.4fr; gap: 16px; }
 .value-tabs { display: flex; flex-direction: column; gap: 8px; }
 .value-tabs button { min-height: 94px; display: grid; grid-template-columns: 48px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 16px 18px; border: 1px solid #d9d5e8; border-radius: 20px; text-align: left; background: transparent; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
@@ -316,7 +326,7 @@ img, video { display: block; max-width: 100%; }
   .visual-story__lead { grid-column: 1 / -1; grid-row: auto; }
   .value-selector, .trajectory-block, .entry-picker { grid-template-columns: 1fr; }
   .trajectory-block__head { grid-row: auto; }
-  .results-grid { grid-template-columns: 1fr 1fr; }
+  .results-grid, .recognition-grid { grid-template-columns: 1fr 1fr; }
   .project { min-height: 340px; }
   .people-grid img { height: 420px; }
   .tag-system, .coverage-block, .event-calendar, .needs-grid, .quiz-block { grid-template-columns: 1fr; }
@@ -339,7 +349,7 @@ img, video { display: block; max-width: 100%; }
   .section-label { margin-bottom: 32px; }
   .split-heading { margin-bottom: 42px; }
   .split-heading h2 { font-size: clamp(38px, 11vw, 54px); }
-  .network-stats, .activity-grid, .benefit-calculator, .opportunities-grid, .quiet-options, .materials-links { grid-template-columns: 1fr; }
+  .network-stats, .activity-grid, .benefit-calculator, .opportunities-grid, .recognition-grid, .quiet-options, .materials-links { grid-template-columns: 1fr; }
   .network-stats article { min-height: 115px; }
   .identity-grid article { padding: 23px; }
   .action-route { margin-top: 46px; }
