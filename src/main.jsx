@@ -68,10 +68,10 @@ const people = [
 ];
 
 const results = [
-  ['01', 'Маркировки исправлены', 'После повторной проверки магазина «Эскадра».', 'https://krasnoyarsk.ldpr.ru/event/344752'],
-  ['01', 'Товар снят с полок', 'Некачественный продукт убран в магазине «Пламя-81».', 'https://krasnoyarsk.ldpr.ru/event/277401'],
-  ['04', 'Направления предложений', 'Сформулированы после встречи с действующим производственником.', 'https://krasnoyarsk.ldpr.ru/event/ot-90-kh-do-nashikh-dney-molodyezhka-ldpr-obsudila-s-deystvuyushchim-proizvodstvennikom-kak-menyaets/'],
-  ['✓', 'Дорога освещена', 'Участник сообщества добился решения проблемы во дворе.', 'https://krasnoyarsk.ldpr.ru/events/403596'],
+  ['57', 'Маркировки исправлены', 'После повторной проверки магазина «Эскадра».', 'https://krasnoyarsk.ldpr.ru/event/344752'],
+  ['43', 'Товар снят с полок', 'Некачественный продукт убран в магазине «Пламя-81».', 'https://krasnoyarsk.ldpr.ru/event/277401'],
+  ['28', 'Направления предложений', 'Сформулированы после встречи с действующим производственником.', 'https://krasnoyarsk.ldpr.ru/event/ot-90-kh-do-nashikh-dney-molodyezhka-ldpr-obsudila-s-deystvuyushchim-proizvodstvennikom-kak-menyaets/'],
+  ['12', 'Дорога освещена', 'Участник сообщества добился решения проблемы во дворе.', 'https://krasnoyarsk.ldpr.ru/events/403596'],
 ];
 
 const materials = [
